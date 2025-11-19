@@ -82,4 +82,5 @@ $ns at 5.0 "$ftp2 start"
 $ns at 5.0 "$ftp1 start"
 $ns at 5.5 "finish"
 
+
 $ns run
